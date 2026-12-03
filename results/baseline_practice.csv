@@ -1,0 +1,2 @@
+example_id,source_id,split,method,source_words,reference_words,baseline_words,rouge1_f1,rouge2_f1,rougeL_f1
+train-002,PIB-002,train,first_three_sentences,646,67,72,0.5142857142857143,0.15942028985507245,0.2571428571428572

@@ -1,0 +1,170 @@
+id,task,target,ambiguous,reference,answer,words
+test-001,acronym,IFA,FALSE,Internal Financial Advisers,IFACONTACT,1
+test-002,acronym,GeM,FALSE,Government e-Marketplace,GEO Management System,3
+test-003,acronym,BPR,FALSE,Business Process Re-engineering,Business Process Reengineering,3
+test-004,acronym,GMV,FALSE,Gross Merchandise Value,Gross Merchandise Volume,3
+test-005,acronym,MSEs,FALSE,Micro and Small Enterprises,MSEs,1
+test-006,acronym,QRs,TRUE,Qualitative Requirements,"QRs are short-term, flexible procurement arrangements used by the armed forces to meet specific product requirements.",16
+test-007,acronym,AITB,FALSE,Additional Instructions to Bidders,"AITB stands for ""Asset Identification Template.""",6
+test-008,acronym,AMC,TRUE,Annual Maintenance Contract,Amalgamated Mercantile Company,3
+test-009,acronym,BG,TRUE,Bank Guarantee,Bank Guarantees,2
+test-010,acronym,BIS,TRUE,Bureau of Indian Standards,Bilateral Investment Treaty,3
+test-011,acronym,BOC,FALSE,Bid Opening Committee,Board of Control for Cricket in India,7
+test-012,acronym,BOQ,FALSE,Bill of Quantities,BIDQ,1
+test-013,acronym,BSD,FALSE,Bid Securing Declaration,BSD,1
+test-014,acronym,BSTC,FALSE,Buyer Specific Terms and Conditions,Business Standard Television Channel,4
+test-015,acronym,CFA,FALSE,Competent Financial Authority,Chief Financial Officer,3
+test-016,acronym,CCI,TRUE,Competition Commission of India,Comprehensive Classification of International Criminals,5
+test-017,acronym,CIF,TRUE,Cost Insurance and Freight,CIF,1
+test-018,acronym,CIPP,FALSE,Code of Integrity for Public Procurement,Cost-Effectiveness Program Implementation Process,4
+test-019,acronym,CMC,TRUE,Comprehensive Maintenance Contract,Comprehensive Maintenance Coverage,3
+test-020,acronym,CMC,TRUE,Contract Management Committee,Contract Management Commission,3
+test-021,acronym,COI,TRUE,Conflict of Interest,Corruption of Interest,3
+test-022,acronym,CPPP,FALSE,Central Public Procurement Portal,Central Procurement Policy Platform,4
+test-023,acronym,CPSE,FALSE,Central Public Sector Enterprise,Central Public Service Enterprise,4
+test-024,acronym,CRAC,FALSE,Consignee Receipt and Acceptance Certificate,Consignee's Receipt for Acceptance of Delivery,6
+test-025,acronym,CVC,FALSE,Central Vigilance Commission,Contractual Creditors' Creditors' Committee,4
+test-026,acronym,CVO,FALSE,Chief Vigilance Officer,Chief Vendor Officer,3
+test-027,acronym,DAP,TRUE,Delivered at Place,DAP,1
+test-028,acronym,DDP,FALSE,Delivered Duty Paid,Direct Delivery Per Container (DDP),5
+test-029,acronym,DP,TRUE,Delivery Period,Delayed Payment Order,3
+test-030,acronym,DSC,TRUE,Digital Signature Certificate,Digital Signatures,2
+test-031,acronym,EMD,FALSE,Earnest Money Deposit,EMD - Emergency Medical Treatment and Discharge,7
+test-032,acronym,EoI,FALSE,Expression of Interest,Executive Officer of International Relations,5
+test-033,acronym,EPC,FALSE,"Engineering, Procurement and Construction",Engineering Procurement Contract,3
+test-034,acronym,ERV,FALSE,Exchange Rate Variation,Ethereum Virtual Currency,3
+test-035,acronym,FA,TRUE,Framework Agreement,Financial Aid Agreement,3
+test-036,acronym,FA,TRUE,Financial Adviser,Financial Advisor,2
+test-037,acronym,FM,TRUE,Force Majeure,Fiscal Management Agreement,3
+test-038,acronym,GCC,TRUE,General Conditions of Contract,General Cooperation Agreement,3
+test-039,acronym,GPA,TRUE,GeM Pool Account,GPA,1
+test-040,acronym,GRIR,FALSE,Goods Receipt and Inspection Report,Goods Received Individually,3
+test-041,acronym,GTC,FALSE,General Terms and Conditions,General Terms of Contract,4
+test-042,acronym,GTE,FALSE,Global Tender Enquiry,Global Telecommunications Enterprise,3
+test-043,acronym,IEM,FALSE,Independent External Monitor,Institution for Material Integrity,4
+test-044,acronym,IFD,FALSE,Integrated Finance Department,Financial Intermediary Development Commission,4
+test-045,acronym,IPR,FALSE,Intellectual Property Rights,Intellectual Property Rights,3
+test-046,acronym,ITB,FALSE,Instructions to Bidders,Information Technology Board,3
+test-047,acronym,LC,TRUE,Letter of Credit,Letter of Credit,3
+test-048,acronym,LD,FALSE,Liquidated Damages,Leverage,1
+test-049,acronym,LCC,FALSE,Life Cycle Costing,Life Cycle Cost,3
+test-050,acronym,LPP,FALSE,Last Purchase Price,Line of business plan,4
+test-051,acronym,LTE,TRUE,Limited Tender Enquiry,Long Term Evolution,3
+test-052,acronym,MSA,FALSE,Mediated Settlement Agreement,Multi-Side Agreement Statement,3
+test-053,acronym,MSP,TRUE,Mediation Service Provider,Mediation Service Provider,3
+test-054,acronym,NIT,TRUE,Notice Inviting Tender,National Institute of Technology,4
+test-055,acronym,NPV,FALSE,Net Present Value,Net Present Value,3
+test-056,acronym,OEM,FALSE,Original Equipment Manufacturer,OEM,1
+test-057,acronym,OTE,FALSE,Open Tender Enquiry,Open Tender Evaluation Template,4
+test-058,acronym,PAC,TRUE,Proprietary Article Certificate,Proprietary Item Explanation,3
+test-059,acronym,PBG,FALSE,Performance Bank Guarantee,Performance Bond Guaranty,3
+test-060,acronym,PPD,FALSE,Procurement Policy Division,Procurement Policy Division,3
+test-061,acronym,PPP,TRUE,Public Private Partnership,Public-Private Partnership,2
+test-062,acronym,PQC,FALSE,Pre-qualification Criterion,Prior Experience Certification Program,4
+test-063,acronym,PR,TRUE,Purchase Requisition,Request for Office Furniture,4
+test-064,acronym,PRC,TRUE,Provisional Receipt Certificate,Payment Receipt for Consignment,4
+test-065,acronym,PVC,TRUE,Price Variation Clause,Polyvinyl chloride,2
+test-066,acronym,QCBS,FALSE,Quality and Cost Based Selection,Quality Control Board System,4
+test-067,acronym,RC,TRUE,Rate Contract,Regulatory Commission,2
+test-068,acronym,RCM,FALSE,Reverse Charge Mechanism,Responsible Conduct of Money Transactions,5
+test-069,acronym,RTI,TRUE,Right to Information,Request for Information on Records,5
+test-070,acronym,SC,TRUE,Survey Committee,Sustainable Circular Material Council,4
+test-071,acronym,SCC,FALSE,Special Conditions of Contract,Specific Contract Requirements,3
+test-072,acronym,SD,TRUE,Security Deposit,Security Deposit,2
+test-073,acronym,SLA,FALSE,Service Level Agreement,Service Level Agreement,3
+test-074,acronym,SLTE,FALSE,Special Limited Tender Enquiry,Single Sign-On Token Exchange,4
+test-075,acronym,STE,FALSE,Single Tender Enquiry,Supplier,1
+test-076,acronym,TCO,TRUE,Total Cost of Ownership,Total Cost of Ownership,4
+test-077,acronym,TDS,FALSE,Tax Deducted at Source,Taxes on Sales (TDS),4
+test-078,acronym,ToR,FALSE,Terms of Reference,"To Resolve The Target Acronym Using Context And Question: The committee's ToR specified its assignment and responsibilities. In this context, expand ToR and give its meaning in one line.",29
+test-079,acronym,ToT,FALSE,Transfer of Technology,ToT,1
+test-080,acronym,TS,TRUE,Technical Specification,"The TS refers to ""the required characteristics"" or ""the specified features.""",11
+test-081,summarisation,,,"The Department of Pension and Pensioners’ Welfare launched a month-long campaign on 1 July 2024 to address family pension grievances. It identified 1,891 grievances registered on CPENGRAMS across 46 ministries and departments and resolved 1,737, about 92%, by the end of the campaign. The remaining cases were to be handled by the respective ministries and departments. Many grievances concerned defence, railway and Central Armed Police Forces pensioners, and the campaign also addressed banking issues.","The Ministry of Personnel, Public Grievances & Pensions launched a month-long special campaign aimed at resolving 92% of family pension cases. This initiative resolved 1,737 out of 1,891 identified cases, achieving a 92% target. The campaign was successful across multiple departments including Defence Pensioners, Railway Pensioners, and CAPFs Pensioners. Key contributors included Secretaries of various departments, DG BSF, Controller General of Accounts, and representatives from Pensioners' Welfare Associations. The campaign effectively addressed banking issues and other grievances related to Defence Pensioners, Railway Pensioners, and CAPFs Pensioners. It significantly reduced the number of pending family pension cases, making up about 20-25% of all grievances registered annually on the CPENGRAMS platform.",109
+test-082,summarisation,,,"GeM moved public purchasing towards a digital process and opened government markets to businesses of different sizes. The release describes participation by small enterprises and women-owned firms, applications in health-sector procurement, and the platform's use of technology to support public service delivery.","India's GeM platform has transformed public procurement from manual to digital, fostering inclusivity and efficiency. The platform supports both traditional and emerging sectors, enhancing accessibility and participation. GeM has significantly impacted procurement for vaccines, syringes, medical kits, and healthcare supplies, demonstrating its role in advancing public service delivery. The platform's focus on AI, analytics, and transparency ensures robustness and user satisfaction. Over the past decade, GeM has built a transparent, inclusive, and efficient public procurement ecosystem, contributing to India's goal of Viksit Bharat.",83
+test-083,summarisation,,,"The budget measures described include revised thresholds for classifying MSMEs, expanded credit guarantees and a credit card scheme for registered micro enterprises. Support also includes a new fund of funds for startups and proposed loans for first-time entrepreneurs from specified groups.","The Union Budget 2025-26 includes several measures to strengthen the MSME sector:
+
+1. **Investment and Turnover Limits**: The investment and turnover limits for MSME classification have been raised by 2.5 times and 2 times, respectively.
+2. **Credit Access**: A new scheme provides financial support to first-time entrepreneurs from disadvantaged backgrounds, with a reduction in the loan interest rate for loans in 27 priority sectors.
+3. **First-Time Entrepreneurs**: The credit guarantee cover for micro and small enterprises has been increased from ₹5 crore to ₹10 crore, enabling additional credit of ₹1.5 lakh crore over five years.
+4. **Exporters**: Term loans up to ₹20 crore are available to exporter MSMEs, including a fund of ₹10,000 crore for startups.
+5. **Women Entrepreneurs**: A focus product scheme supports design, component manufacturing, and non-leather footwear production, creating 22 lakh jobs and generating a turnover of ₹4 lakh crore.
+6. **S",145
+test-084,summarisation,,,"The committee reviewed the MSME ministry's proposed grants and questioned whether headline allocations reflected funds available for development. It drew attention to underspending and incomplete implementation of announcements. Its recommendations included redirecting unused funds, reviewing large spending shortfalls and giving greater weight to capital investment.","**Summary:**
+
+The Department-Related Parliamentary Standing Committee on Industry (Rajya Sabha) presented its report on the Demands for Grants (2026-27) of the Ministry of Micro, Small and Medium Enterprises (MSME) to the Parliament on March 11, 2026. The committee examined the demand for grants, focusing on key areas such as PMEGP, PM Vishwakarma, Credit Guarantee Mechanisms, Public Procurement, Delayed Payments, and the functioning of autonomous bodies and institutions. The committee also reviewed the demand for grants 2026-27 (Demand No. 68) of the Ministry of MSME under Rule 272 of the Rajya Sabha. Key findings include inflated headline numbers, ineffective development outlays, and the need for reconfiguration of expenditure plans. The committee recommended actions to address these issues, including redeployment of GECL funds, mandatory mid-year reviews, and restructuring of expenditure priorities.",129
+test-085,summarisation,,,"The ministry describes Udyam registration, revised size thresholds and support for micro-enterprise creation. It reports progress under the credit-linked PMEGP scheme and the introduction of regional-language applications. It also identifies credit guarantees as an instrument for supporting small firms.","The Micro, Small, and Medium Enterprises (MSME) sector plays a vital role in India's economy, supporting employment at low capital costs, promoting industrialization, and reducing regional imbalances. The Ministry of MSME, under the leadership of the Government of India, has initiated numerous initiatives to grow and develop the MSME sector, including Khadi, Village, and Coir industries. Key milestones include launching the Udyam Registration Portal and Udyam Assist Platform, which facilitated easier registration and access to various schemes. The Ministry also introduced the Credit Guarantee Scheme for Micro and Small Enterprises (CGSMSE), aiming to provide credit guarantees for MSEs without collateral security.",101
+test-086,summarisation,,,"GeM marked seven years of SWAYATT, an initiative to broaden access to public purchasing. The programme included entrepreneurs' experiences and a review of participation by women-led enterprises and startups. The release reports growth in order values and participation among the groups the initiative aims to reach.","### Summary
+
+**Government e-Marketplace (GeM)** celebrated the seven-year journey of its flagship initiative, **SWAYATT - Startups, Women and Youth Advantage through e-Transactions**, reaffirming its commitment to democratizing government procurement for startups, women entrepreneurs, and youth across India. The initiative leverages the digital procurement infrastructure of GeM to enable direct participation by SMEs, MSEs, and self-help groups in government procurement. Key achievements include:
+
+- **Access to Markets**: Reduced barriers to entry for startups, women entrepreneurs, and MSEs.
+- **Access to Finance**: Enabled SMEs to access government funds, fostering innovation and scaling.
+- **Access to Value Addition**: Facilitated direct market connections between enterprises and buyers, boosting business growth.
+
+The commemorative program marked the seven-year journey of SWAYATT, featuring presentations by key stakeholders and a short film showcasing the initiative's impact. GeM aims to make public procurement more inclusive by empowering startups, women entrepreneurs, and youth through digital platforms.",146
+test-087,summarisation,,,"GeM's ten-year review reports growth in procurement value and seller participation, including orders fulfilled by small enterprises. It cites a study of buyer benefits, measures intended to reduce friction for sellers, and survey findings on buyer satisfaction. Technology supports the purchasing process on the platform.","The Government e Marketplace (GeM) has completed ten years of operations on 9 August 2026, marking a decade of transforming public procurement through technology, transparency, efficiency, and good governance. The platform has facilitated a cumulative Gross Merchandise Value (GMV) of over ₹20 lakh crore through more than 3.78 crore orders. Participation on the platform has expanded significantly over the past decade, with the number of profile-completed sellers increasing from 3,339 to 25.45 lakh, primary buyer organizations growing from 1,707 to 1.37 lakh, and Micro and Small Enterprises (MSEs) registering 2,424 to 12.25 lakh. GeM has promoted inclusive public procurement, with MSEs fulfilling orders worth more than ₹9.07 lakh crore, accounting for 45.6 per cent of the cumulative GMV. It has also improved ease of doing business, introducing seller-friendly measures such as reduced transaction charges and orders up to ₹10",139
+test-088,summarisation,,,GeM marked the anniversary of its inclusion initiative and described training and onboarding work for smaller sellers. A partnership with the women's wing of FICCI was intended to strengthen market access. Dedicated storefronts and capacity-building efforts support women-led enterprises and startups seeking government business.,"GeM, a government eMarketplace, celebrated its sixth year of ""Startups, Women & Youth Advantage"" through eTransactions (SWAYATT) initiative at its New Delhi headquarters on February 19, 2025. The initiative aims to increase participation of women-led enterprises and youth in public procurement. It focuses on enhancing ease of doing business and establishing direct market links to annual public procurements. GeM has expanded its reach by providing direct access for women entrepreneurs with government buyers, ensuring better product prices, and promoting hyper-local job creation. The initiative also includes partnerships with FICCI-FLO, a forum representing over 9,500 women entrepreneurs, to facilitate training, onboarding, and linkages. GeM's mission is to democratize access to opportunities for women entrepreneurs and empower more than 29,000 startups with business opportunities on the portal.",125
+test-089,summarisation,,,"GeM marked seven years of Womaniya, which helps women entrepreneurs and self-help groups access public purchasing. It reported participation by women-led small enterprises, discussed capability building and highlighted a new partnership to strengthen business awareness. Entrepreneurs shared their experiences during the programme.","### Summary
+
+**GeM Marked Seven Years of Impact:**
+
+- **Initiative Overview:** GeM, launched in 2019, serves as a platform for women-led MSEs to secure public procurement orders.
+  
+- **Significance:** It marks the seventh year since the initiative began, leading to over 2 lakh women-led MSEs registering on the GeM portal, securing over ₹80 billion in public procurements, representing 4.7% of GeM's total order value.
+
+- **Impact:** The initiative has enabled women entrepreneurs and SHGs to participate in government markets, reducing entry barriers and increasing access to government procurement.
+
+- **Key Achievements:**
+  - More than 2 lakh women-led MSEs registered on the GeM portal.
+  - Secured over ₹80 billion in public procurements.
+  - Represented 4.7% of GeM's total order value.
+
+- **Policies and Partnerships:**
+  - GeM grew from an access-enabling platform to a national ecosystem of opportunity.
+  - Policy-enabled",138
+test-090,summarisation,,,"GeM reported annual procurement of four lakh crore rupees, with services contributing to the increase. State buyers and central public enterprises helped drive demand. The release describes outreach through local service and postal networks and work on the technology platform to support a broader range of buyers and sellers.","GeM, an innovative public procurement platform, has reported a significant increase in Gross Merchandise Value (GMV), marking a substantial leap from the previous fiscal year. This achievement underscores GeM's unique digital capabilities and functionalities, which have enhanced efficiency, transparency, and seamless participation in government tenders. GeM has successfully procured over 50% of the GMV through its services, demonstrating a notable surge of 205%. The portal has significantly boosted the participation of small domestic entrepreneurs in government tenders, fostering innovation and economic growth. GeM's extensive reach and robust ecosystem have enabled it to connect with over 1.5 million Government buyers and sellers, contributing to nearly 85% of the ₹ 4 lakh crore GMV. Additionally, GeM has collaborated with 5.2 million CSCs and 1.5 million India Post offices, providing a level-playing field for diverse sellers and service providers. The company's commitment to inclusivity and technology-driven solutions has led to the creation of a modern infrastructure, enabling seamless public procurement and promoting job creation and increased",163
+test-091,summarisation,,,GeM reported procurement worth two lakh crore rupees during FY 2022–23. The minister discussed transparency in government buying and encouraged more vendors to participate. The release traces growth in transactions and describes the range of goods and services available on the platform.,"In the fiscal year 2022-2023, the procurement of goods and services from the Government e Marketplace (GeM) reached Rs 2 lakh crore, marking a significant milestone. This achievement underscores the role of GeM as a digital tool in enhancing public and national interests. The Minister highlighted GeM’s significance during a press conference, commending its robust ecosystem of buyers and sellers, which have played a crucial role in the company's success. The Prime Minister aims to ensure that GeM grows faster, aiming for a future where the government departments run at the highest levels of integrity and transparency, with participation from people from remote areas, and women entrepreneurs and startups participating equally in government procurements. GeM has seen substantial growth, surpassing previous figures, and continues to be a key player in government procurement. The Minister also emphasized the importance of maintaining high standards of integrity and inclusivity within the GeM ecosystem.",150
+test-092,summarisation,,,"The Cabinet approved allowing cooperatives to buy through GeM. The plan calls for a validated list of eligible cooperatives, dedicated onboarding and technical support. The Ministry of Cooperation would issue guidance. Payment arrangements were also to be developed to protect sellers and support timely settlement.","The Union Cabinet approved GeM's expansion to allow cooperative buyers on the platform. GeM is already fully developed as a one-stop portal facilitating online procurement of goods and services. It is transparent, efficient, has economies of scale, and is fast in procuring. The Ministry of Cooperation wants cooperative societies to be able to buy goods and services on GeM. This would help increase transparency, efficiency, and competitive prices.",68
+test-094,summarisation,,,"GeM and SEWA signed an agreement to help women-led businesses and self-help groups participate in government purchasing. Training SEWA members, developing material in local languages and connecting underserved sellers to the platform are central to the partnership. The release also discusses market access and financing barriers.","GeM and SEWA have signed a Memorandum of Understanding (MoU) to support last-mile women-led micro and small enterprises, women entrepreneurs, and SHGs in public procurement. The MoU aims to empower these groups with GeM processes, facilitate sales on the platform, and provide financial assistance. It includes training for women entrepreneurs and SHGs, creation of product categories, and development of outlets. GeM will focus on increasing participation from last-mile sellers in rural areas, including women-led micro and small enterprises, women entrepreneurs, and SHGs. This partnership will leverage the network of women entrepreneurs through SEWA to ensure inclusivity and participation in public procurement. Engagement with local bodies and Panchayat Raj institutions will spur hyper-local procurement, leading to job creation and economic empowerment in rural India.",123
+test-095,summarisation,,,"GeM reported that annual procurement had reached one lakh crore rupees in FY 2021–22. The release highlights buying by central public enterprises, participation by small firms and the platform's role in widening access. It also discusses comparisons of prices and potential savings for buyers.","The Indian government's e-commerce marketplace, GeM, achieved significant growth in procurement value from INR 1 lakh crore in FY 2021-22 to INR 1 trillion in FY 2022-23. This marked a 160% increase compared to the previous fiscal year. GeM has transformed public procurement in India, driving three key pillars: inclusion, usability, and transparency and efficiency. The portal has processed over 31.5 million orders, surpassing Rs. 1 lakh crore in just under a year. GeM has seen a 160% growth in GMV, with a 160% increase in GMV in FY 2022-23. The company has transformed public procurement, including inclusion, usability, and transparency, and has significantly reduced costs. GeM has also expanded its reach, with over 30% of its business coming from MSME units and over 6% from female entrepreneurs. The platform has seen a 15% increase in buyer-onboarding",137
+test-096,summarisation,,,"The department describes ways for pensioners to submit life certificates remotely, including doorstep support through postal and banking channels. It discusses video identification and face authentication as ways to reduce dependence on visits or specialised devices. The review also describes work to consolidate pension rules.","**Summary:**
+
+- **Introduction:** An online system for submitting life certificates ""Jeevan Pramaan"" was launched by the Hon'ble Prime Minister in November 2014.
+  
+- **Benefits:** Pensioners can submit life certificates anytime and from anywhere via biometric devices, making the process more convenient.
+  
+- **Implementation:** DoPPW has roped in 1,89,000 postmen and 1,945,130 pensioners, and 12 banks have adopted the video-based customer identification process.
+  
+- **Future Plans:** The department plans to introduce a face-authentication technology-based system for digital life certificates, reducing dependency on external devices and improving accessibility.
+  
+- **Rationale:** The revised rules aim to simplify pension procedures and ensure easier access for all pensioners/family pensioners.",104
+test-097,summarisation,,,"The department reports extensive use of face authentication in the digital life certificate campaign. It also describes pension grievance monitoring, forwarding improvements, special campaigns and pension adalats. These measures addressed pending cases, including family pension issues, alongside other pensioner welfare initiatives.","In 2025, the Department of Pension & Pensioners' Welfare implemented several initiatives to enhance welfare for pensioners, streamline grievance redressal, and promote digitization in pension processes. Key achievements include:
+
+- Generation of 1.54 million digital life certificates (DLCs) through face authentication technology.
+- Resolution of over 1.07 million grievances, with 25,117 family pension cases and 13,113 super senior pensioner cases.
+- Implementation of a one-month special campaign focusing on resolving 2,210 grievances, achieving 93% success rate.
+- Successful resolution of complex cases like minors and dependent daughters.
+- Recognition of 15 exemplary write-ups by retiring officials, with 33% awarding to women.
+- Launch of a monthly series featuring awardees and prominent retired personalities.
+- Integration of PFMS with Bhavishya for end-to-end digitization of pension applications.
+- Continuous efforts to achieve complete digitization of pension application processes.",136
+test-098,summarisation,,,"The review describes a family pension grievance campaign, a pre-retirement counselling workshop and a digital life certificate campaign using face authentication. It reports grievance resolution across departments and a fall in average resolution time. Monitoring includes monthly performance reports and tracking how grievances reach the department.","In 2024, the Department of Pension & Pensioners' Welfare implemented several initiatives to enhance welfare for pensioners, streamline grievance redressal, and promote digitization in pension processes. Key activities included:
+
+1. **Campaigns**: Implemented 1737 family pensioners grievances, 54th Pre-Retirement Counselling Workshop, and 39.18 lac DLCs.
+2. **Enhancements**: Introduced new features for tracking grievances, reducing resolution time from 36 days to 26 days, and increasing successful resolutions from 0.54% to 94%.
+3. **Collaboration**: Collaborated with the Controller General of Defense Accounts (CGDA) to resolve 7,810 grievances, marking the highest percentage in the scheme's history.
+4. **Workshops**: Conducted workshops in Ahmedabad, Jammu, and Delhi, benefiting over 1,840 retiring officials through coverage of pension benefits, DLC submissions, and investment options.",116
+test-099,summarisation,,,"The department describes its nationwide digital life certificate campaign, the Anubhav awards and webinars to share retirees' experiences. It also reports work with banks on an integrated pensioner portal. Bhavishya supports online tracking of pension sanction and payment across participating government bodies.","**Facts Summary:**
+
+- **Pensioners' Portal Launch**: The Integrated Pensioners' Portal has been launched in collaboration with SBI and other banks, benefiting 11 million pensioners.
+  
+- **Bankers' Awareness Series**: Workshops were conducted to reduce root causes of grievances against pensioners, resulting in the removal of 3578 physical files and 3836 electronic files.
+
+- **Special Campaign 2.0**: 60 circulars were issued for pensioners' ease of living, with 37 cities receiving them.
+
+- **Digital Life Certificate (DLC)** Campaign**: 30.85 lakh central government pensioners used DLC successfully, with 2.88 lakh DLCs created through Face authentication.
+
+- **Anubhav Awards**: An awards scheme was initiated in 2015 to incentivize retirement employees to submit write-ups, with 15 awardees receiving awards.
+
+- **Dissemination of Best Practices**: Anubhav Portal was created in 2015, featuring",125
+test-100,summarisation,,,The release describes a unified pension application and arrangements for retiring officials to complete it electronically. It also covers integration of a bank's pension portal with Bhavishya and work on family pension grievances. The changes aim to simplify applications and improve how pensioners access services.,"In a significant move aiming to enhance the ease of living for senior citizens and pensioners, Union Minister Dr. Jitendra Singh announced the launch of a single unified form, merging nine separate forms into one ""Form 6-A."" This initiative reflects Prime Minister Narendra Modi's commitment to simplifying processes for senior citizens, allowing them to contribute effectively to the vision of a ""Viksit Bharat,"" preserving their energy and expertise while saving valuable time. The Department of Pension has been at the forefront of introducing numerous reforms, including the Digital Life Certificates, Pension Adalats, Anubhav Awards, and Pre-Retirement Counseling Workshops. These initiatives have ensured transparency, efficiency, and a seamless experience for pensioners across the country.",113

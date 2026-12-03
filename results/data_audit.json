@@ -1,0 +1,35 @@
+{
+  "train": {
+    "rows": 2,
+    "duplicate_ids": 0,
+    "duplicate_inputs": 0,
+    "invalid_summary_lengths": []
+  },
+  "validation": {
+    "rows": 1,
+    "duplicate_ids": 0,
+    "duplicate_inputs": 0,
+    "invalid_summary_lengths": []
+  },
+  "test": {
+    "rows": 100,
+    "duplicate_ids": 0,
+    "duplicate_inputs": 0,
+    "invalid_summary_lengths": []
+  },
+  "train vs validation": [],
+  "train vs test": [
+    {
+      "ids": [
+        "train-002",
+        "test-081"
+      ],
+      "exact": false,
+      "same_source": false,
+      "shared_8grams": [
+        "by the department of pension and pensioners welfare"
+      ]
+    }
+  ],
+  "validation vs test": []
+}

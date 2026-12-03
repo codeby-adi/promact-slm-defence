@@ -1,0 +1,81 @@
+﻿id,target,ambiguous,reference,fp16_answer,fp16_match,nf4_answer,nf4_match
+test-001,IFA,false,Internal Financial Advisers,IFACONTACT,False,International Finance Agency,False
+test-002,GeM,false,Government e-Marketplace,GEO Management System,False,Geometric mean,False
+test-003,BPR,false,Business Process Re-engineering,Business Process Reengineering,False,Business Process Reengineering (BPR),False
+test-004,GMV,false,Gross Merchandise Value,Gross Merchandise Volume,False,GMV,False
+test-005,MSEs,false,Micro and Small Enterprises,MSEs,False,MSEs,False
+test-006,QRs,true,Qualitative Requirements,"QRs are short for ""Quick Response"" systems.",False,QRs are short-range radio communication systems used by military forces to communicate with aircraft and other equipment.,False
+test-007,AITB,false,Additional Instructions to Bidders,"AITB stands for ""Asset Identification Template.""",False,All Intangible Assets Under Construction,False
+test-008,AMC,true,Annual Maintenance Contract,Amalgamated Mercantile Company,False,Amplification Center,False
+test-009,BG,true,Bank Guarantee,Bank Guarantees,False,Bank Guarantee (BG),False
+test-010,BIS,true,Bureau of Indian Standards,Bilateral Investment Treaty,False,Bilateral Information Standard,False
+test-011,BOC,false,Bid Opening Committee,Board of Control for Cricket in India,False,Board of Council,False
+test-012,BOQ,false,Bill of Quantities,BIDQ,False,Bidding Order Quantity (BOQ),False
+test-013,BSD,false,Bid Securing Declaration,BSD,False,Berthing Stationary Boarding System,False
+test-014,BSTC,false,Buyer Specific Terms and Conditions,Business Standard Television Channel,False,Bidding Strategy Committee,False
+test-015,CFA,false,Competent Financial Authority,Chief Financial Officer,False,Central Financial Authority,False
+test-016,CCI,true,Competition Commission of India,Comprehensive Classification of International Criminals,False,Comité de Contrat pour la Surveillance et l'Intégration des Contrats (CCSI),False
+test-017,CIF,true,Cost Insurance and Freight,CIF,False,Cost International Freight,False
+test-018,CIPP,false,Code of Integrity for Public Procurement,Cost-Effectiveness Program Implementation Process,False,Cost per iteration (cost of each round),False
+test-019,CMC,true,Comprehensive Maintenance Contract,Comprehensive Maintenance Coverage,False,Customer Maintenance Commission,False
+test-020,CMC,true,Contract Management Committee,Contract Management Commission,False,Contract Management Committee,True
+test-021,COI,true,Conflict of Interest,Corruption of Interest,False,Conflict of Interest,True
+test-022,CPPP,false,Central Public Procurement Portal,Central Procurement Policy Platform,False,Public Procurement Plan Office,False
+test-023,CPSE,false,Central Public Sector Enterprise,Central Public Service Enterprise,False,Central Government-owned Corporation for Supply Excellence,False
+test-024,CRAC,false,Consignee Receipt and Acceptance Certificate,Consignee's Receipt for Acceptance of Delivery,False,Consignee's record of receipt,False
+test-025,CVC,false,Central Vigilance Commission,Contractual Creditors' Creditors' Committee,False,CVC Guidance,False
+test-026,CVO,false,Chief Vigilance Officer,Chief Vendor Officer,False,Chief Vouch Officer,False
+test-027,DAP,true,Delivered at Place,DAP,False,Delivery Address Protocol,False
+test-028,DDP,false,Delivered Duty Paid,Direct Delivery Per Container (DDP),False,Direct Delivery Price,False
+test-029,DP,true,Delivery Period,Delayed Payment Order,False,Delivery Point,False
+test-030,DSC,true,Digital Signature Certificate,Digital Signatures,False,Digital Signaling Code,False
+test-031,EMD,false,Earnest Money Deposit,EMD - Emergency Medical Treatment and Discharge,False,Emergency Medical Department,False
+test-032,EoI,false,Expression of Interest,Executive Officer of International,False,Executive Officer of the Board,False
+test-033,EPC,false,"Engineering, Procurement and Construction",Engineering Procurement Contract,False,Engineering Procurement Contract,False
+test-034,ERV,false,Exchange Rate Variation,Ethereum Virtual Currency,False,"ERV is an abbreviation for ""electronic revenue value"".",False
+test-035,FA,true,Framework Agreement,Financial Aid Agreement,False,Financial Assistance Agreement,False
+test-036,FA,true,Financial Adviser,Financial Advisor Agency,False,Financial Advice Agency,False
+test-037,FM,true,Force Majeure,Fiscal Management Agreement,False,Fiduciary obligation,False
+test-038,GCC,true,General Conditions of Contract,General Cooperation Agreement,False,General Cooperation Agreement,False
+test-039,GPA,true,GeM Pool Account,GPA,False,GPA,False
+test-040,GRIR,false,Goods Receipt and Inspection Report,Goods Received Individually,False,Goods received and inspected for quality and conformity to specifications.,False
+test-041,GTC,false,General Terms and Conditions,General Terms of Contract,False,General Terms of Contract,False
+test-042,GTE,false,Global Tender Enquiry,Global Telecommunications Enterprise,False,Global Technology Enterprise,False
+test-043,IEM,false,Independent External Monitor,Institution for Material Integrity,False,Institution of Public Management,False
+test-044,IFD,false,Integrated Finance Department,Financial Intermediary Development Commission,False,Financial Intermediary Development Commission,False
+test-045,IPR,false,Intellectual Property Rights,Intellectual Property Rights,True,Intellectual Property Rights,True
+test-046,ITB,false,Instructions to Bidders,Information Technology Board,False,ITB - Information Technology Business Group,False
+test-047,LC,true,Letter of Credit,Letter of Credit,True,Letter of Credit,True
+test-048,LD,false,Liquidated Damages,Leverage,False,Long duration,False
+test-049,LCC,false,Life Cycle Costing,Life Cycle Cost,False,Life Cycle Cost (LC),False
+test-050,LPP,false,Last Purchase Price,Line of Purchase Order,False,Long Process Payment,False
+test-051,LTE,true,Limited Tender Enquiry,Long Term Evolution,False,LTE is a technology used for mobile data transmission.,False
+test-052,MSA,false,Mediated Settlement Agreement,Multi-Side Agreement Statement,False,Mediation Agreement,False
+test-053,MSP,true,Mediation Service Provider,Mediation Service Provider,True,Mediation body,False
+test-054,NIT,true,Notice Inviting Tender,National Institute of Technology,False,National Institute of Technology,False
+test-055,NPV,false,Net Present Value,Net Present Value,True,Net Present Value,True
+test-056,OEM,false,Original Equipment Manufacturer,OEM,False,OEM - Original Equipment Manufacturer,False
+test-057,OTE,false,Open Tender Enquiry,Open Tender Evaluation Template,False,Open-Ended Tender Option,False
+test-058,PAC,true,Proprietary Article Certificate,Political Action Committee,False,Public Advisory Committee,False
+test-059,PBG,false,Performance Bank Guarantee,Performance Bond Guaranty,False,Performance contract,False
+test-060,PPD,false,Procurement Policy Division,Procurement Policy Division,True,Procurement Planning Division,False
+test-061,PPP,true,Public Private Partnership,Public-Private Partnership,True,Public-Private Partnership (PPP),False
+test-062,PQC,false,Pre-qualification Criterion,Prior Experience Certification (PEC),False,Prior Experience Experience of the bidder,False
+test-063,PR,true,Purchase Requisition,Request for Office Furniture,False,Request for office furniture.,False
+test-064,PRC,true,Provisional Receipt Certificate,Payment Receipt for Consignment,False,Payment Request for Acceptance (PRCA),False
+test-065,PVC,true,Price Variation Clause,Polyvinyl chloride,False,Polyvinyl chloride (PVC),False
+test-066,QCBS,false,Quality and Cost Based Selection,Quality Control Board System,False,Quality Control Board System,False
+test-067,RC,true,Rate Contract,Regulatory Commission,False,Reduced cost per unit,False
+test-068,RCM,false,Reverse Charge Mechanism,Responsible Conduct of Money Transactions,False,Responsible Person for Corporate Reporting (RCP),False
+test-069,RTI,true,Right to Information,Request for Information on Records,False,Request for Information on Procurement Records,False
+test-070,SC,true,Survey Committee,Sustainable Circular Material Council,False,SC = Systematic Check (context),False
+test-071,SCC,false,Special Conditions of Contract,Specific Contract Requirements,False,Specific Contract Requirements,False
+test-072,SD,true,Security Deposit,Security Deposit,True,Security Deposit,True
+test-073,SLA,false,Service Level Agreement,Service Level Agreement (SLA),False,Service level agreement (SLA),False
+test-074,SLTE,false,Special Limited Tender Enquiry,Single Sign-On Token Exchange,False,Single Sign-On Token,False
+test-075,STE,false,Single Tender Enquiry,Supplier,False,STP,False
+test-076,TCO,true,Total Cost of Ownership,Total Cost of Ownership,True,Total Cost of Capital,False
+test-077,TDS,false,Tax Deducted at Source,Taxes on Sales (TDS),False,Total Diligence Tax,False
+test-078,ToR,false,Terms of Reference,To Resolve The Target Acronym Using Context,False,"ToR is an abbreviation for ""to request"" or ""to request approval.""",False
+test-079,ToT,false,Transfer of Technology,ToT,False,Transfer of ownership,False
+test-080,TS,true,Technical Specification,"The TS refers to ""the required characteristics"" or ""the specified features.""",False,The Target acronym refers to the TS.,False

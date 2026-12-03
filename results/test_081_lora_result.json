@@ -1,0 +1,12 @@
+{
+  "id": "test-081",
+  "source_id": "PIB-FAMILY-PENSION-2024",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter": "qwen_lora_pilot",
+  "passage_words": 592,
+  "prediction": "The Ministry of Personnel, Public Grievances & Pensions launched a month-long special campaign aimed at resolving 92% of family pension cases. This initiative, known as \"RU-433,\" has been successful in achieving its goal, with 1,737 out of 1,891 identified cases successfully resolved. The campaign was led by Union Minister Dr. Jitendra Singh, who announced it on July 1, 2024. The campaign was structured into three phases:\n\n1. **First Phase**: From July 1 to July 31, 2024, 54% of the targets were met.\n2. **Second Phase**: From August 1 to August 31, 2024, 60% of the targets were reached.\n3. **Third Phase**: From September 1 to September 30, 2024, 73% of the targets were",
+  "summary_words": 113,
+  "within_120_words": true,
+  "contains_unsupported_fact": true,
+  "review_note": "The resolved and identified case counts are correct. The source reports weekly progress; the prediction invents monthly phases. It also treats the achieved 92% as a target and RU-433 as the campaign name."
+}

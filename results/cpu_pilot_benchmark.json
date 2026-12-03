@@ -1,0 +1,32 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct merged LoRA pilot",
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "torch_version": "2.14.1+cu130",
+  "cpu_threads": 1,
+  "prompt": "Passage: Government e-Marketplace (GeM) is an online portal for government procurement. Expand GeM and explain its role in one sentence.",
+  "input_tokens": 60,
+  "max_new_tokens": 32,
+  "timing": "Generation including prompt processing; excludes model loading and warm-up",
+  "runs": [
+    {
+      "run": 1,
+      "new_tokens": 32,
+      "seconds": 10.46066306800003,
+      "tokens_per_second": 3.0590795049971975
+    },
+    {
+      "run": 2,
+      "new_tokens": 32,
+      "seconds": 6.223591015999773,
+      "tokens_per_second": 5.141726041723107
+    },
+    {
+      "run": 3,
+      "new_tokens": 32,
+      "seconds": 6.644087013999979,
+      "tokens_per_second": 4.816312599845807
+    }
+  ],
+  "median_tokens_per_second": 4.816312599845807
+}

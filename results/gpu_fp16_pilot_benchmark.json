@@ -1,0 +1,34 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct merged LoRA pilot",
+  "gpu": "Tesla T4",
+  "precision": "float16",
+  "prompt": "Passage: Government e-Marketplace (GeM) is an online portal for government procurement. Expand GeM and explain its role in one sentence.",
+  "input_tokens": 60,
+  "max_new_tokens": 32,
+  "model_allocation_mib": 950.1669921875,
+  "peak_generation_allocation_above_baseline_mib": 953.86328125,
+  "median_tokens_per_second": 28.311887457556125,
+  "runs": [
+    {
+      "run": 1,
+      "new_tokens": 32,
+      "seconds": 1.1302672789997814,
+      "tokens_per_second": 28.311887457556125,
+      "answer": "Government e-Marketplace (GeM) serves as a centralized platform where various government agencies can collaborate on procurement activities, facilitating efficient and streamlined processes for public sector"
+    },
+    {
+      "run": 2,
+      "new_tokens": 32,
+      "seconds": 1.3042296569997234,
+      "tokens_per_second": 24.535556163945433,
+      "answer": "Government e-Marketplace (GeM) serves as a centralized platform where various government agencies can collaborate on procurement activities, facilitating efficient and streamlined processes for public sector"
+    },
+    {
+      "run": 3,
+      "new_tokens": 32,
+      "seconds": 0.9522154669998599,
+      "tokens_per_second": 33.605839338886426,
+      "answer": "Government e-Marketplace (GeM) serves as a centralized platform where various government agencies can collaborate on procurement activities, facilitating efficient and streamlined processes for public sector"
+    }
+  ]
+}

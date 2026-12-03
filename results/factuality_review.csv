@@ -1,0 +1,39 @@
+id,model,at_least_one_unsupported_claim,example_or_note,reviewer
+test-081,FP16,True,92% achieved recast as the target,AI-assisted; human review pending
+test-082,FP16,True,Guarantees user satisfaction,AI-assisted; human review pending
+test-083,FP16,True,Exporter loan amount and credit card categories mixed,AI-assisted; human review pending
+test-084,FP16,False,No unsupported claim identified,AI-assisted; human review pending
+test-085,FP16,False,No unsupported claim identified,AI-assisted; human review pending
+test-086,FP16,True,Adds access to government funds,AI-assisted; human review pending
+test-087,FP16,True,Attributes all-MSE figure to women-led MSEs,AI-assisted; human review pending
+test-088,FP16,True,Conflates launch with anniversary,AI-assisted; human review pending
+test-089,FP16,True,"Misconverts INR 80,000 crore to INR 80 billion",AI-assisted; human review pending
+test-090,FP16,True,Attributes 205% growth to overall GMV,AI-assisted; human review pending
+test-091,FP16,True,Savings minimum recast as an average,AI-assisted; human review pending
+test-092,FP16,False,No unsupported claim identified,AI-assisted; human review pending
+test-094,FP16,True,Attributes employment/economic-growth statement to the wrong speaker,AI-assisted; human review pending
+test-095,FP16,True,Adds a 2022–23 growth comparison,AI-assisted; human review pending
+test-096,FP16,True,Confuses doorstep banking and video identification cohorts,AI-assisted; human review pending
+test-097,FP16,True,1.54 crore converted to 1.54 million,AI-assisted; human review pending
+test-098,FP16,True,Attributes a women award share of 33% to this report,AI-assisted; human review pending
+test-099,FP16,True,11 lakh converted to 11 million,AI-assisted; human review pending
+test-100,FP16,False,No unsupported claim identified,AI-assisted; human review pending
+test-081,NF4,True,92% achieved recast as the target,AI-assisted; human review pending
+test-082,NF4,True,Adds general economic growth as an established outcome,AI-assisted; human review pending
+test-083,NF4,True,Unsupported exporter loan cap,AI-assisted; human review pending
+test-084,NF4,True,Nil expenditure on one budget head applied to the whole ministry,AI-assisted; human review pending
+test-085,NF4,True,Adds agricultural productivity,AI-assisted; human review pending
+test-086,NF4,True,Calls an order count an order value,AI-assisted; human review pending
+test-087,NF4,True,Wrong platform launch year and order units,AI-assisted; human review pending
+test-088,NF4,True,Calls six-year anniversary the first year,AI-assisted; human review pending
+test-089,NF4,False,No unsupported claim identified,AI-assisted; human review pending
+test-090,NF4,True,Misstates post-office network count,AI-assisted; human review pending
+test-091,NF4,True,Turns ministerial praise into a pledge of support,AI-assisted; human review pending
+test-092,NF4,True,Broadens cooperative eligibility to private buyers,AI-assisted; human review pending
+test-094,NF4,True,Adds a VSNL training curriculum,AI-assisted; human review pending
+test-095,NF4,True,Invents the subsequent fiscal-year figure,AI-assisted; human review pending
+test-096,NF4,True,Inflates number of postal personnel,AI-assisted; human review pending
+test-097,NF4,True,Moves grievance figures to certificates,AI-assisted; human review pending
+test-098,NF4,True,Adds an unsupported demographic statistic,AI-assisted; human review pending
+test-099,NF4,True,11 lakh converted to 11 million,AI-assisted; human review pending
+test-100,NF4,False,No unsupported claim identified,AI-assisted; human review pending
