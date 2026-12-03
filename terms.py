@@ -3,7 +3,7 @@ import re
 def find_terms(text):
     # Includes uppercase terms (OROP) and mixed-case forms (GeM, MoD).
     words = re.findall(r"\b[A-Za-z][A-Za-z0-9]{1,14}\b", text)
-    return list(dict.fromkeys(w for w in words if sum(c.isupper() for c in w) >= 2))
+    return list(dict.fromkeys(w for w in words if sum(c.isupper() for c in w) >= 2 or re.fullmatch(r"[A-Z]+[0-9]+", w)))
 
 
 def explicit_expansion(text, term):

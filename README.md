@@ -1,16 +1,14 @@
 # Offline public procurement and policy assistant
 
-Upload a reviewed, public text PDF from the desktop. Select a page range, then generate a short source extract and a contextual acronym list. The optional trained Qwen draft runs locally. The interface uses a file chooser and has no web server.
+Open a public procurement or policy PDF in a local browser. Uploading it automatically generates a short summary and a list of acronym candidates across all readable pages. The app sends the PDF to Python on the same machine. No account or internet connection is needed in source mode.
 
 ## Start on a laptop
 
-Extract the entire ZIP. Use desktop Python 3.11 or 3.12 with Tk support. On Windows, double-click **START_WINDOWS.bat** in the extracted folder. On macOS/Linux run **python3 app.py** from the project root. If Linux lacks Tk, install the distribution's python3-tk package during setup.
+1. Extract the **entire ZIP**. With desktop Python 3.11 or 3.12 installed, double-click **START_WINDOWS.bat**. On macOS/Linux run `python3 web_app.py` from the extracted folder. Keep the terminal open. If the browser does not open automatically, copy the printed local address into your browser.
+2. Click **Choose a PDF** or drop **examples/OROP_pages_1-3.pdf** into the upload area. The result appears automatically. Expand **Source context** under an acronym for its evidence. You should see OROP, PBOR and CPC resolved, with RM marked unclear. Multiple explicit meanings have separate evidence entries.
+3. For a selected passage, open **Page range and model options**, enter the pages, and click **Analyse PDF**. The default extract is capped at 120 words. Whole-document views outside the 500–1,500 word assignment range are a convenience feature. The optional trained draft uses passages in the assigned range and shows its own length and evidence limitations.
 
-1. Click **Open PDF** and select **examples/OROP_pages_1-3.pdf**.
-2. Keep pages **1 to 3** and click **Generate**. The default source mode works with the included pypdf reader, without pip or model files. Expected results include a 69-word extract and OROP, PBOR and CPC expansions. RM is unresolved.
-3. For a single term enter its acronym before clicking Generate. An empty term selects both document tasks. The summary requires 500–1,500 words; scanned pages need prior OCR.
-
-The source mode copies sentences and explains expansions with source context. This is a rules-based fallback. Selecting **Include local Qwen pilot draft** invokes the trained model. In document view the model supplies an additional summary; in single-term mode it proposes an expansion and meaning when direct evidence lookup is inconclusive. Verify the draft against the PDF. Only use reviewed public, unclassified, non-operational sources. Keyword checks can miss paraphrases and can also reject benign material.
+The default source summary selects sentences; it runs even with Python site packages disabled using the bundled PDF reader. The optional model uses local Qwen weights. The older Tk window remains available through `python app.py`, and the CLI through `python demo.py`. Picture-only PDFs require OCR. Detection is heuristic; abbreviations without enough evidence stay unresolved. Headings, initials, unusual spelling and ambiguous usages can still cause errors. Only upload reviewed public documents; the scope filter can miss paraphrases and over-reject benign text.
 
 ## One-time setup for the trained model
 
@@ -23,10 +21,10 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements-model.txt
 .\.venv\Scripts\python prepare_model.py
 .\.venv\Scripts\python verify_offline.py --qwen
-.\.venv\Scripts\python app.py
+.\.venv\Scripts\python web_app.py
 ```
 
-On macOS/Linux create the environment with `python3 -m venv .venv`, then replace the Windows interpreter path above with `.venv/bin/python`. In the window select **Include local Qwen pilot draft**. Once prepared, the model loader always uses local files. To verify on the actual laptop, disconnect Wi-Fi and repeat the last two commands. The batch launcher uses the project virtual environment if present.
+On macOS/Linux create the environment with `python3 -m venv .venv`, then replace the Windows interpreter path above with `.venv/bin/python`. Open **Page range and model options**, select **Include trained Qwen draft**, then click **Analyse PDF**. Once prepared, the model loader always uses local files. To verify on the actual laptop, disconnect Wi-Fi and repeat the last two commands. The batch launcher uses the project virtual environment if present.
 
 The model resides in `models/base/` and the adapter in `models/adapter/`. Never put private documents into the repository. For GPU quantisation use a separate free CUDA runtime with bitsandbytes; the desktop path does not need it. Base model source and terms: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
 
@@ -37,6 +35,7 @@ Run from the root. The first four commands also work without the model environme
 ```sh
 python demo.py examples/OROP_pages_1-3.pdf --pages 1 3
 python verify_offline.py
+python verify_frontend.py
 python audit_data.py
 python evaluate.py
 python check_refusals.py
@@ -68,3 +67,7 @@ This generation uses NF4, greedy decoding and the same task prompts and generati
 ## AI assistance
 
 AI helped draft code, labels, test prompts, documentation and parts of the data preparation, and scored archived outputs. The candidate executed the historical Colab runs and demonstrated PDF processing. The packaging assistant produced the desktop version, the source-mode checks, rescoring and report. Independent candidate review has not been asserted. In an interview, distinguish extracted sentences from generated text, report the two-example training size, and show a case where the trained model changes a qualifying condition.
+
+## Frontend verification
+
+The loopback upload test ran on the three-page sample and the original eight-page OROP PDF, with both the optional table reader and the portable fallback. See `results/frontend_checks.txt`. This tests the actual local HTTP endpoint. Browser rendering on the candidate laptop still needs a live check.

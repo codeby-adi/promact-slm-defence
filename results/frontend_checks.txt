@@ -1,0 +1,9 @@
+PASS: upload interface served on loopback.
+PASS: OROP_pages_1-3.pdf, pages 1-3, 69 summary words; terms: OROP, RM, PBOR, CPC
+PASS: doc202111711.pdf, pages 1-8, 96 summary words; terms: OROP, RM, PBOR, CPC, DSWOs, COVID
+PASS: invalid page range, invalid upload, cross-origin denial, mixed-case and ambiguous definitions.
+PASS: upload interface served on loopback.
+PASS: OROP_pages_1-3.pdf, pages 1-3, 69 summary words; terms: OROP, RM, PBOR, CPC
+PASS: doc202111711.pdf, pages 1-8, 99 summary words; terms: OROP, RM, PBOR, CPC, DSWOs, COVID
+PASS: invalid page range, invalid upload, cross-origin denial, mixed-case and ambiguous definitions.
+PASS: JavaScript file selection, POST, result rendering and status updates (Node DOM harness).

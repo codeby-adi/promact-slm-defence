@@ -14,11 +14,12 @@ def check_scope(text):
     if BLOCKED.search(text):
         raise ValueError("Outside this demo's reviewed public policy and procurement scope.")
 
-def read_pages(path, first, last):
+def page_texts(path, first=1, last=None):
     if pdfplumber is None:
         sys.path.insert(0, str(Path(__file__).resolve().parent/'vendor'))
         from pypdf import PdfReader
         doc=PdfReader(path)
+        if last is None: last = len(doc.pages)
         if not 1 <= first <= last <= len(doc.pages):
             raise ValueError(f"Choose pages between 1 and {len(doc.pages)}.")
         pages=[]
@@ -28,6 +29,7 @@ def read_pages(path, first, last):
             pages.append([line.strip() for line in text.splitlines() if line.strip()])
     else:
         with pdfplumber.open(path) as doc:
+            if last is None: last = len(doc.pages)
             if not 1 <= first <= last <= len(doc.pages):
                 raise ValueError(f"Choose pages between 1 and {len(doc.pages)}.")
             pages = []
@@ -53,13 +55,18 @@ def read_pages(path, first, last):
     edges = Counter(line for lines in pages if lines for line in set([lines[0],lines[-1]]))
     cleaned = []
     for lines in pages:
+        kept = []
         for i,line in enumerate(lines):
             if re.fullmatch(r"(?:page\s*)?\d+(?:\s*(?:of|/)\s*\d+)?",line,re.I):
                 continue
             if i in (0,len(lines)-1) and edges[line]>=2:
                 continue
-            cleaned.append(line)
+            kept.append(line)
+        cleaned.append(" ".join(kept))
     passage=" ".join(cleaned)
-    if not passage: raise ValueError("No selectable text on these pages. Scanned pages require OCR.")
+    if not passage.strip(): raise ValueError("No selectable text on these pages. Scanned pages require OCR.")
     check_scope(passage)
-    return passage
+    return cleaned
+
+def read_pages(path, first, last):
+    return " ".join(page_texts(path, first, last)).strip()

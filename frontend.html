@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Policy Reader · Offline PDF assistant</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f3ee;color:#192e30;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+header{background:#173c3b;color:#fff;padding:18px max(5vw,20px);font-weight:650;letter-spacing:.04em}
+header span{float:right;color:#d5e6db;font-size:.85rem}main{max-width:1020px;margin:46px auto;padding:0 20px}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.1}h1{font-size:clamp(2.5rem,6vw,4rem);margin:0 0 12px}h2{font-size:1.7rem;margin:0 0 10px}
+p{margin:0 0 18px}.panel,article{border:1px solid #cbd5cf;background:white;border-radius:12px;padding:22px;margin:18px 0}
+.drop{display:block;text-align:center;background:#edf4ee;border:1.5px dashed #779187;border-radius:8px;padding:24px;cursor:pointer}
+.drop strong{display:block;font-size:1.1rem}.drop:focus-within,.drop.over{outline:2px solid #11685e}.drop input{max-width:100%;margin:10px 0 0}
+details{margin:16px 0}summary{cursor:pointer}input[type=number]{width:80px;padding:5px;margin:8px}
+button{background:#1d6359;color:white;font:inherit;font-weight:600;border:none;border-radius:6px;padding:9px 19px;cursor:pointer}
+button:disabled{opacity:.55}small,#status{color:#405858}#status{display:block;margin-top:10px}
+.term{border-top:1px solid #d8dfda;padding:14px 0}.term strong{font-size:1.08rem}.term p{margin:5px 0}
+blockquote{margin:7px 0;padding-left:14px;border-left:3px solid #b8cfc4;color:#435852}.term details{margin:4px 0}
+</style>
+<header>Policy Reader <span>Local PDF assistant</span></header>
+<main><h1>Read a policy PDF</h1><p>Choose a public procurement or policy document to see its summary and acronym definitions.</p>
+<section class="panel"><label class="drop" id="drop"><strong>Choose a PDF or drop it here</strong>
+<input id="file" type="file" accept=".pdf,application/pdf"></label>
+<details><summary>Page range and model options</summary>
+<label>First page <input id="first" type="number" min="1" value="1"></label>
+<label>Last page <input id="last" type="number" min="1" placeholder="Last"></label><br>
+<label><input id="qwen" type="checkbox"> Include trained Qwen draft (local weights required)</label>
+</details>
+<button id="run" disabled>Analyse PDF</button><span id="status" role="status" aria-live="polite"></span></section>
+<div id="results"></div></main>
+<script>
+const el=id=>document.getElementById(id);
+let selected=null,version=0;
+function node(tag,text,parent){const n=document.createElement(tag);n.textContent=text;parent.append(n);return n}
+function select(file){version++;selected=file;el('results').replaceChildren();el('run').disabled=!file;el('status').textContent=file?file.name:''}
+async function analyse(){
+ if(!selected)return;
+ const token=++version;el('run').disabled=true;el('results').replaceChildren();el('status').textContent='Reading '+selected.name+'…';
+ try{
+  const opts=new URLSearchParams({first:el('first').value||'1',last:el('last').value,qwen:el('qwen').checked?'1':'0'});
+  const response=await fetch('/analyse?'+opts,{method:'POST',headers:{'Content-Type':'application/pdf'},body:selected});
+  const data=await response.json();if(token!==version)return;if(!response.ok)throw Error(data.error);
+  el('status').textContent=selected.name+' · Pages '+data.first+'–'+data.last+' · '+data.words+' words';
+  const root=el('results'),card=()=>node('article','',root);
+  let a=card();node('h2','Source summary',a);node('p',data.summary||'No complete sentence suitable for a short summary was found.',a);
+  if(data.blank.length)node('small','Pages without readable text: '+data.blank.join(', '),a);
+  if(data.draft||data.model_note){a=card();node('h2','Qwen pilot draft',a);node('p',data.draft||data.model_note,a)}
+  a=card();node('h2','Acronyms',a);if(!data.acronyms.length)node('p','No acronym candidates detected.',a);
+  for(const row of data.acronyms){const item=node('div','',a);item.className='term';node('strong',row.term,item);
+   node('small','  ·  Found on page '+row.pages.join(', '),item);
+   if(!row.definitions.length){node('p','Expansion unclear in this document.',item);continue}
+   for(const [phrase,page,line] of row.definitions){node('p',phrase+' · p. '+page,item);
+    if(line){const d=node('details','',item);node('summary','Source context',d);node('blockquote',line,d)}}
+  }
+ }catch(e){if(token===version)el('status').textContent=e.message}
+ finally{if(token===version)el('run').disabled=false}
+}
+el('file').onchange=()=>{select(el('file').files[0]);analyse()};
+el('run').onclick=analyse;
+el('drop').ondragover=e=>{e.preventDefault();el('drop').classList.add('over')};
+el('drop').ondragleave=()=>el('drop').classList.remove('over');
+el('drop').ondrop=e=>{e.preventDefault();el('drop').classList.remove('over');select(e.dataTransfer.files[0]);analyse()};
+</script></html>
